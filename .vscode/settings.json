@@ -1,0 +1,15 @@
+{
+  // Força o VS Code a reconhecer arquivos Django como HTML
+  "files.associations": {
+    "**/templates/**/*.html": "html",
+    "*.html": "html"
+  },
+  // Adiciona suporte específico para Django dentro dos HTML
+  "emmet.includeLanguages": {
+    "django-html": "html"
+  },
+  "[django-html]": {
+    // Define o Prettier como formatador de arquivos Django HTML
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}
